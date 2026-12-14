@@ -30,6 +30,37 @@
 window.ARTICLES = [
 
   {
+    id: "challenge-inclusion-2026-finale",
+    title: "Challenge Inclusion 2026&nbsp;: une finale encore portée par des initiatives inclusives à forte valeur ajoutée",
+    dateLabel: "11 décembre 2026", dateISO: "2026-12-11",
+    categorie: "actualite", theme: "inclusion", themes: ["inclusion", "evenement"], type: "article", tag: "Inclusion",
+    image: "assets/img/actu/challenge-inclusion-2026-finale.jpg",
+    excerpt: "Le 10 décembre 2026 à Lyon, les 12 finalistes de la 6ᵉ édition du Challenge Inclusion ont présenté leur initiative lors de la grande finale. Le CH du Vinatier remporte la catégorie des acteurs publics.",
+    external: null,
+    body: "<p>Le 10 décembre 2026 à Lyon, les 12 finalistes de la 6ᵉ édition du Challenge Inclusion ont présenté leur initiative lors de la grande finale.</p>"
+      + "<p>12 projets aussi différents les uns que les autres, mais avec un objectif commun&nbsp;: accompagner des publics dans l'accès à des services et à des activités, quelles que soient leurs différences.</p>"
+      + "<p>Parmi ces projets, les 3 finalistes de la catégorie réservée aux acteurs publics ont été invités à échanger avec le jury, puis à pitcher devant un parterre d'invités.</p>"
+      + "<h3>Nos 3 finalistes</h3>"
+      + "<ul>"
+      + "<li>La Ville et Métropole de Toulouse, projet «&nbsp;Ensemble pour l'inclusion&nbsp;: sensibiliser pour agir&nbsp;»</li>"
+      + "<li>Le CCAS de Toulon, projet «&nbsp;Mieux manger pour tous&nbsp;»</li>"
+      + "<li>Le Centre hospitalier du Vinatier, projet «&nbsp;OUPS&nbsp;!&nbsp;»</li>"
+      + "</ul>"
+      + "<p>C'est finalement le <strong>CH du Vinatier</strong> qui remporte l'édition 2026. Bravo à lui, mais aussi à l'ensemble des porteurs de projet qui font avancer l'inclusion par leurs actions.</p>"
+      + "<figure class=\"article-figure\" style=\"max-width:480px;margin-left:auto;margin-right:auto;\">"
+      + "<picture><source srcset=\"assets/img/actu/challenge-inclusion-2026-laureat-vinatier.webp\" type=\"image/webp\">"
+      + "<img src=\"assets/img/actu/challenge-inclusion-2026-laureat-vinatier.jpg\" width=\"820\" height=\"820\" alt=\"Mathieu Lacroix, lauréat de la catégorie Structures publiques porteuses d'initiatives inclusives, sur scène avec son trophée pour le projet OUPS&nbsp;!\" loading=\"lazy\"></picture>"
+      + "<figcaption>Catégorie «&nbsp;Structures publiques porteuses d'initiatives inclusives&nbsp;»&nbsp;: le projet OUPS&nbsp;! du CH du Vinatier favorise l'expression et l'inclusion des jeunes autistes à travers l'art du clown.</figcaption></figure>"
+      + "<p>Sous le parrainage de Sofiane Ribes, les convives ont vécu une soirée pleine d'émotion, rythmée par les témoignages poignants de personnes qui vivent les projets ou qui les font vivre.</p>"
+      + "<p>Rendez-vous en 2027 pour une nouvelle édition, avec de nouveaux projets qui font avancer l'inclusion&nbsp;!</p>"
+      + "<h3>Pour aller plus loin</h3>"
+      + "<ul>"
+      + "<li><a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7537164924175814657/\" target=\"_blank\" rel=\"noopener\">Découvrir les 4 lauréats sur LinkedIn<span class=\"visually-hidden\"> (nouvelle fenêtre)</span></a></li>"
+      + "<li><a href=\"https://www.challenge-inclusion.fr/\" target=\"_blank\" rel=\"noopener\">Voir les vidéos des lauréats sur challenge-inclusion.fr<span class=\"visually-hidden\"> (nouvelle fenêtre)</span></a></li>"
+      + "</ul>"
+  },
+
+  {
     id: "congres-andcdg-2026",
     title: "Congrès de l'ANDCDG – 15 et 16 octobre 2026",
     dateLabel: "16 octobre 2026", dateISO: "2026-10-16",
