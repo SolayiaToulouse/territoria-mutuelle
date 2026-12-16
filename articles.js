@@ -61,6 +61,68 @@ window.ARTICLES = [
   },
 
   {
+    id: "salon-des-maires-2026-bilan",
+    title: "Un Salon des maires 2026 propice aux échanges et aux rencontres",
+    dateLabel: "26 novembre 2026", dateISO: "2026-11-26",
+    categorie: "actualite", theme: "evenement", type: "article", tag: "Événement",
+    image: "assets/img/actu/salon-maires-2026-video.jpg",
+    excerpt: "Les 24, 25 et 26 novembre, TERRITORIA mutuelle était présente au Salon des maires et des collectivités locales. Trois partenariats en faveur de la prévention ont été signés : Fair Play for Planet, SALVUM et le centre de gestion des Landes.",
+    external: null,
+    body: "<p>Les 24, 25 et 26 novembre derniers, TERRITORIA mutuelle assurait sa présence au Salon des maires et des collectivités locales.</p>"
+      + "<p>Avec un stand TERRITORIA/APICIL, les élus et salariés de la marque TERRITORIA ont pu accueillir différents temps d'échanges se traduisant par des partenariats en faveur de la prévention au sein des collectivités.</p>"
+      + "<p>Philippe MAHÉ, président de TERRITORIA mutuelle, a ainsi signé différentes conventions avec&nbsp;:</p>"
+      + "<h3>Fair Play for Planet</h3>"
+      + "<p>Accompagner 13 collectivités dans une démarche éco-responsable visant un équipement sportif structurant dans lequel travaillent des agents, afin de les engager également dans ce processus.</p>"
+      + "<p>Cet accompagnement rejoint des enjeux de transition écologique, de RSO et de santé environnementale. Au-delà du soutien financier, ce partenariat contribue à diffuser une culture de la responsabilité au sein des équipements sportifs et à accompagner concrètement leur évolution, à l'heure où les réalités liées au changement climatique impactent la santé environnementale et le cadre de travail que représentent les équipements sportifs pour des agents.</p>"
+      + "<h3>SALVUM</h3>"
+      + "<p>Faire bénéficier une cinquantaine de collectivités d'un accès à la plateforme de SALVUM, qui propose plus de 60 modules digitaux sur la prévention santé, le secourisme et la sécurité routière. À travers cette opération spéciale, TERRITORIA mutuelle, nouvellement constituée en livre III du code de la mutualité, entend lancer une dynamique en matière d'accompagnement et de services relatifs à la prévention et à la promotion de la santé.</p>"
+      + "<p>La signature du partenariat s'est faite en présence de la première collectivité bénéficiaire d'un accès pour ses agents, Maen Roch, située en Ille-et-Vilaine. En présence de son maire, M. Thomas Janvier, la commune démontre l'attention portée par les collectivités, même petites, aux questions de prévention santé et de bien-être de leurs agents.</p>"
+      + "<h3>Le centre de gestion des Landes</h3>"
+      + "<p>Signature d'une convention en faveur de la prévention&nbsp;: adossée à la convention de participation, elle prévoit plusieurs services et actions mis à la disposition de la collectivité par TERRITORIA mutuelle, telles qu'une enveloppe financière annuelle, des formations, des ressources informatives et pédagogiques ou encore la participation à un club préventeur animé par TERRITORIA mutuelle.</p>"
+      + "<p>Rendez-vous est donné pour l'édition 2027, avec encore davantage de rencontres avec les élus et les acteurs qui font vivre les territoires&nbsp;!</p>"
+      + "<p>La vidéo du Salon des maires et des collectivités locales est à retrouver sur <a href=\"https://youtu.be/E-DLq5U69o0\" target=\"_blank\" rel=\"noopener\">YouTube<span class=\"visually-hidden\"> (nouvelle fenêtre)</span></a>.</p>"
+  },
+
+  {
+    id: "mutualite-nouvelle-aquitaine-nouveau-siege",
+    title: "La Mutualité Française Nouvelle-Aquitaine inaugure son nouveau siège social",
+    dateLabel: "23 novembre 2026", dateISO: "2026-11-23",
+    categorie: "actualite", theme: "vie-institutionnelle", type: "article", tag: "Vie institutionnelle",
+    image: "assets/img/actu/mutualite-na-siege-cour.jpg",
+    excerpt: "Le 23 novembre, l'un de nos administrateurs a découvert le nouveau siège de l'union régionale Nouvelle-Aquitaine de la FNMF, inauguré en présence du président de la FNMF.",
+    external: null,
+    body: "<p>Le 23 novembre dernier, l'un de nos administrateurs, Daniel CHE, a pu découvrir le nouveau siège de l'union régionale Nouvelle-Aquitaine de la FNMF, TERRITORIA mutuelle étant adhérente de la FNMF en sa qualité de mutuelle de livre III du code de la mutualité.</p>"
+      + "<p>Situé dorénavant sur la rive gauche de Bordeaux, à la frontière des quartiers des Chartrons et Grand Parc, ce changement d'adresse traduit la volonté de l'UR Nouvelle-Aquitaine de s'inscrire dans un cadre favorable au développement de ses projets et de ses échanges avec les acteurs de la santé.</p>"
+      + "<p><a href=\"https://nouvelle-aquitaine.mutualite.fr/actualites/bertrand-dupouy-reelu-president-mutualite-francaise-nouvelle-aquitaine-2024/\" target=\"_blank\" rel=\"noopener\">Bertrand Dupouy<span class=\"visually-hidden\"> (nouvelle fenêtre)</span></a>, président de la Mutualité Française Nouvelle-Aquitaine, a inauguré ce nouvel environnement de travail en présence du président de la FNMF, Éric CHENUT. La soirée a été l'occasion de rappeler l'importance du rôle des acteurs mutualistes face aux enjeux sociétaux en matière de protection de la santé.</p>"
+      + "<figure class=\"article-figure\">"
+      + "<picture><source srcset=\"assets/img/actu/mutualite-na-siege-accueil.webp\" type=\"image/webp\">"
+      + "<img src=\"assets/img/actu/mutualite-na-siege-accueil.jpg\" alt=\"L'espace d'accueil du nouveau siège de la Mutualité Française Nouvelle-Aquitaine\" loading=\"lazy\"></picture></figure>"
+      + "<figure class=\"article-figure\">"
+      + "<picture><source srcset=\"assets/img/actu/mutualite-na-siege-ruban.webp\" type=\"image/webp\">"
+      + "<img src=\"assets/img/actu/mutualite-na-siege-ruban.jpg\" alt=\"Inauguration du nouveau siège en présence du président de la FNMF, Éric Chenut&nbsp;: coupe du ruban\" loading=\"lazy\"></picture><figcaption>Inauguration en présence du président de la FNMF, Éric CHENUT.</figcaption></figure>"
+      + "<p>Retrouvez l'article de la FNMF Nouvelle-Aquitaine sur l'inauguration&nbsp;: <a href=\"https://nouvelle-aquitaine.mutualite.fr/actualites/inauguration-siege-social-mutualite-francaise-nouvelle-aquitaine/\" target=\"_blank\" rel=\"noopener\">nouvelle-aquitaine.mutualite.fr<span class=\"visually-hidden\"> (nouvelle fenêtre)</span></a>.</p>"
+  },
+
+  {
+    id: "cancers-masculins-angers-2026",
+    title: "Cancers masculins&nbsp;: Angers Loire Métropole se mobilise",
+    dateLabel: "19 novembre 2026", dateISO: "2026-11-19",
+    categorie: "actualite", theme: "reseau-militant", type: "article", tag: "Réseau militant",
+    image: "assets/img/actu/cancers-masculins-angers-mairie.jpg",
+    excerpt: "Le 19 novembre, 61 agents de la Ville, du CCAS et de la Métropole d'Angers ont participé à des ateliers de sensibilisation aux cancers masculins, portés par les délégués de TERRITORIA mutuelle avec la Ligue contre le cancer.",
+    external: null,
+    body: "<p>À l'occasion d'une campagne de sensibilisation aux cancers masculins, une action a été menée à Angers pour la première fois, le jeudi 19 novembre de 11h00 à 14h00, en partenariat avec la Ligue contre le cancer, la Ville d'Angers et Angers Loire Métropole.</p>"
+      + "<p>5 ateliers d'1 heure ont permis à 61 agents de la Ville, du CCAS et de la Métropole d'être sensibilisés aux cancers masculins et de disposer d'informations sur les causes, les symptômes, les types de cancer, la prévention, les examens, les gestes à connaître et le dépistage.</p>"
+      + "<p>Cette initiative a été portée par David FOURREAU et Adile BOUGRINE, délégués de TERRITORIA mutuelle et agents au sein de la collectivité, engagés tout au long du projet.</p>"
+      + "<p>Les ateliers ont été animés par la Ligue contre le cancer 49. Afin de remercier la Ligue de son intervention réalisée à titre gracieux, TERRITORIA mutuelle a souhaité lui faire un don pour soutenir ses actions.</p>"
+      + "<p>Un grand merci à David et Adile ainsi qu'à la collectivité, qui s'est montrée très ouverte et attentive à la mise en place de cette initiative.</p>"
+      + "<p><em>David Fourreau, notre délégué référent régional, devant la mairie d'Angers.</em></p>"
+      + "<figure class=\"article-figure\">"
+      + "<picture><source srcset=\"assets/img/actu/cancers-masculins-angers-atelier.webp\" type=\"image/webp\">"
+      + "<img src=\"assets/img/actu/cancers-masculins-angers-atelier.jpg\" alt=\"Des agents de la collectivité présentant des supports de prévention lors d'un atelier de sensibilisation\" loading=\"lazy\"></picture></figure>"
+  },
+
+  {
     id: "congres-andcdg-2026",
     title: "Congrès de l'ANDCDG – 15 et 16 octobre 2026",
     dateLabel: "16 octobre 2026", dateISO: "2026-10-16",
